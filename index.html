@@ -1,7 +1,51 @@
-<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PBM Penilaian Santri</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml"><meta name="theme-color" content="#0f5132">
-<style>[hidden]{display:none!important}</style><link rel="stylesheet" href="css/styles.css?v=4"></head><body>
-<div id="login"><form id="lf"><div class="logo">PBM</div><h1>PBM PENILAIAN SANTRI</h1><p>Pondok Baitul Makmur Wonosalam</p>
-<input id="un" placeholder="Username / Nomor Induk" required autocomplete="username"><input id="pw" type="password" placeholder="Password" required autocomplete="current-password"><button>Masuk</button></form></div>
-<div id="app" hidden><aside id="nav"></aside><main><header><b id="ttl"></b><span id="who"></span></header><section id="view"></section></main></div>
-<div id="toast"></div><script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script><script src="js/app.js?v=4"></script></body></html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PBM Penilaian Santri</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#2f54d6">
+<style>[hidden]{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/styles.css?v=5">
+</head>
+<body>
+<div id="login">
+  <form id="lf">
+    <div class="logo">PBM</div>
+    <h1>Penilaian Santri</h1>
+    <p>Pondok Baitul Makmur Wonosalam</p>
+    <input id="un" placeholder="Username / Nomor Induk" required autocomplete="username">
+    <input id="pw" type="password" placeholder="Password" required autocomplete="current-password">
+    <button>Masuk</button>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <aside id="side">
+    <div class="brand"><span class="mark">PBM</span><div><b>Penilaian Santri</b><small>Baitul Makmur Wonosalam</small></div></div>
+    <nav id="nv"></nav>
+    <div class="me">
+      <b id="nm"></b><small id="rl"></small>
+      <div class="th"><span>Tema</span>
+        <div class="sw"><button id="tl" aria-label="Tema terang" title="Terang"></button><button id="td" aria-label="Tema gelap" title="Gelap"></button></div>
+      </div>
+      <div class="net" id="net"></div>
+      <button id="lo" class="ghost">Keluar</button>
+    </div>
+  </aside>
+  <div id="scrim"></div>
+  <main>
+    <header><button id="mb" aria-label="Buka menu">☰</button><b id="ttl"></b></header>
+    <section id="view"></section>
+  </main>
+</div>
+<div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="js/app.js?v=5"></script>
+</body>
+</html>
