@@ -1,4 +1,4 @@
-const C='pbm-v5',A=['./','index.html','css/styles.css','js/app.js','manifest.webmanifest','assets/icons/icon.svg'];
+const C='pbm-v6',A=['./','index.html','css/styles.css','js/app.js','manifest.webmanifest','assets/icons/icon.svg'];
 self.addEventListener('install',e=>{self.skipWaiting();
   // add satu per satu: satu file 404 tidak lagi menggagalkan seluruh instalasi
   e.waitUntil(caches.open(C).then(c=>Promise.all(A.map(u=>c.add(u).catch(()=>{})))));});
