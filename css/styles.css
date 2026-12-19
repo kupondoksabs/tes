@@ -2,7 +2,7 @@
 #login{min-height:100vh;display:grid;place-items:center}#lf{background:#fff;padding:28px;border-radius:16px;width:min(340px,92vw);display:grid;gap:10px;text-align:center;box-shadow:0 4px 20px #0002}
 .logo{background:var(--g);color:var(--gold);font:bold 28px Georgia;border-radius:14px;padding:14px;width:100px;margin:auto}h1{font-size:18px;color:var(--g);margin:4px}
 input,select,textarea,button{padding:10px;border-radius:10px;border:1px solid #ccc;font:inherit}button{background:var(--g);color:#fff;border:0;cursor:pointer}button.s{background:var(--gold);color:#222}
-button:disabled{opacity:.6;cursor:wait}button[hidden]{display:none}
+[hidden]{display:none!important}button:disabled{opacity:.6;cursor:wait}
 #app{display:flex;min-height:100vh}#nav{width:200px;background:var(--g);padding:12px;display:flex;flex-direction:column;gap:6px}#nav button{background:none;text-align:left;color:#fff}#nav button.on{background:var(--gold);color:#222}
 main{flex:1;min-width:0}header{background:#fff;padding:12px 16px;display:flex;justify-content:space-between;border-bottom:3px solid var(--gold)}section{padding:16px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:14px}.card{background:#fff;border-radius:14px;padding:14px;border-left:4px solid var(--gold)}.card b{font-size:24px;color:var(--g);display:block}

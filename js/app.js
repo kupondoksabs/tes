@@ -21,7 +21,7 @@ $('#lf').onsubmit=async e=>{e.preventDefault();const b=e.target.querySelector('b
   catch(x){toast(x.message,1);}finally{b.disabled=false;}};
 const MENU={ADMIN:['Dashboard','Santri','Input Tes','Riwayat','Penilaian','Pengguna'],GURU:['Input Tes','Riwayat','Santri'],SANTRI:['Riwayat']};
 function start(){if(!S||!S.user||!MENU[S.user.role])return logout();
-  $('#login').hidden=true;$('#app').hidden=false;$('#who').textContent=S.user.nama+' ('+S.user.role+')';
+  $('#login').hidden=true;$('#login').style.display='none';$('#app').hidden=false;$('#app').style.display='flex';$('#who').textContent=S.user.nama+' ('+S.user.role+')';
   $('#nav').innerHTML='<b style="color:#d4af37">PBM</b>'+MENU[S.user.role].map(m=>`<button>${m}</button>`).join('')+'<button id="lo">Keluar</button>';
   $('#lo').onclick=logout;
   $('#nav').onclick=e=>{const b=e.target.closest('button');if(b&&b.id!=='lo')go(b.textContent);};
