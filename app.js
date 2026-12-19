@@ -1,4 +1,4 @@
-const API_URL='GANTI_DENGAN_https://script.google.com/macros/s/AKfycbzeGHvBH-JMBWhfatok7F1NHXmjbofjA-R2slDIc_8ASuOoBL-eeHmYbkNiQfI5LJKNOA/execURL_WEB_APP_APPS_SCRIPT';
+const API_URL='GANTI_DENGAN_https://script.google.com/macros/s/AKfycbzeGHvBH-JMBWhfatok7F1NHXmjbofjA-R2slDIc_8ASuOoBL-eeHmYbkNiQfI5LJKNOA/exec';
 let S=JSON.parse(sessionStorage.getItem('pbm')||'null'),charts=[];const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function toast(m,bad){const t=$('#toast');t.textContent=m;t.style.background=bad?'#b00020':'#0f5132';t.style.display='block';setTimeout(()=>t.style.display='none',3000);}
