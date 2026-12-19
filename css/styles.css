@@ -187,3 +187,53 @@ td.low{color:var(--no);font-weight:700}td.num{font-variant-numeric:tabular-nums}
 .up{color:var(--ok);font-weight:700}.down{color:var(--no);font-weight:700}
 .rapor .rcw ul{margin:4px 0 0;padding-left:18px}
 @media print{.chbox{height:280px}}
+
+/* v8: foto, kartu, mode fokus, warna nilai, navigasi bawah */
+.av{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:var(--soft);color:var(--st);display:inline-grid;place-items:center;font-weight:800;font-size:14px}
+span.av::before{content:attr(data-i)}
+.av.sm{width:28px;height:28px;font-size:11px}.av.big{width:72px;height:72px;font-size:22px}
+.nm{display:inline-flex;align-items:center;gap:10px}
+.chks{display:flex;gap:6px 18px;flex-wrap:wrap}
+.chip small{display:block}
+.mb{display:block;height:4px;border-radius:9px;background:color-mix(in srgb,currentColor 22%,transparent);margin-top:5px;overflow:hidden}
+.mb u{display:block;height:100%;background:currentColor;opacity:.85}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:middle;margin:0 2px 0 8px;background:var(--mu)}
+.dot.z-lo{background:var(--no)}.dot.z-mid{background:var(--wn)}.dot.z-hi{background:var(--ok)}
+.in input.z-lo{color:var(--no);border-color:color-mix(in srgb,var(--no) 55%,var(--line))}
+.in input.z-mid{color:var(--wn);border-color:color-mix(in srgb,var(--wn) 55%,var(--line))}
+.in input.z-hi{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 45%,var(--line))}
+.in input.bad{border-color:var(--no);background:var(--nob);color:var(--no)}
+.in input[readonly]{opacity:.7;cursor:not-allowed}
+button.s.on{background:var(--p);color:#fff}
+.fnav{position:sticky;top:0;z-index:15;display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--bg);padding:8px 0;margin-bottom:8px}
+.fnav span{font-size:15px}
+.pwd{margin:6px 0}.pwd summary{cursor:pointer;font-weight:600}
+.pwl{margin:8px 0 4px;padding-left:22px;display:grid;gap:4px;font-size:14px}
+kbd{background:var(--c2);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font:600 12px/1.4 inherit}
+#bn{display:none}
+/* rapor: bingkai */
+.rapor{border:2px solid #222}
+.rapor .rid{display:flex;gap:14px;align-items:flex-start}.rapor .rid .ri{flex:1}
+.rapor .idp3{width:72px;height:90px;object-fit:cover;border:1px solid #333;flex:none}
+/* kartu santri */
+.idgrid{display:grid;grid-template-columns:repeat(auto-fill,85.6mm);gap:6mm;justify-content:start}
+.idc{width:85.6mm;height:54mm;background:#fff;color:#111;border:1px solid #bbb;border-radius:3.5mm;overflow:hidden;display:flex;flex-direction:column;break-inside:avoid;page-break-inside:avoid;box-shadow:var(--sh)}
+.idh{display:flex;align-items:center;gap:2.5mm;padding:2.2mm 3.5mm;background:#2f7d3a;color:#fff}
+.idh img{width:9mm;height:9mm;object-fit:contain;flex:none}
+.idh b{display:block;font-size:8.5pt;line-height:1.15}.idh small{font-size:6pt;opacity:.92}
+.idb{flex:1;display:flex;align-items:center;gap:3.5mm;padding:2.5mm 3.5mm}
+.idp{width:20mm;height:25mm;object-fit:cover;border:.3mm solid #999;border-radius:1mm;flex:none;display:grid;place-items:center;background:#eef2ee;color:#2d6a3a;font-weight:800;font-size:16pt}
+span.idp::before{content:attr(data-i)}
+.idt{flex:1;min-width:0;display:grid;gap:.8mm;font-size:7.5pt;align-content:center}.idt b{font-size:10pt;line-height:1.15}
+.idq{width:17mm;height:17mm;flex:none}.idq svg{width:100%;height:100%;display:block}
+@media(max-width:900px){
+ #bn{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:22;background:var(--card);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));gap:2px}
+ #bn button{flex:1;background:none;color:var(--mu);display:grid;justify-items:center;gap:2px;padding:6px 2px;border-radius:14px;font-size:11px;font-weight:600}
+ #bn button.on{background:var(--soft);color:var(--st)}
+ #view{padding-bottom:120px}.savebar{bottom:84px}
+ .fnav{top:57px}
+ .idgrid{grid-template-columns:1fr;justify-items:start}
+}
+@media print{#bn{display:none!important}
+ .rapor{border:1.5px solid #222;padding:6mm 8mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .idgrid{gap:5mm;grid-template-columns:repeat(2,85.6mm)}.idc{box-shadow:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
