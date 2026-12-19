@@ -5,20 +5,21 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PBM Penilaian Santri</title>
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" href="assets/icons/logo-192.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <meta name="theme-color" content="#2f54d6">
 <style>[hidden]{display:none!important}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="css/styles.css?v=6">
+<link rel="stylesheet" href="css/styles.css?v=7">
 </head>
 <body>
 <div id="login">
   <form id="lf">
-    <div class="logo">PBM</div>
+    <img class="logo" src="assets/icons/logo-192.png" alt="Logo Pondok Pesantren Baitul Makmur Wonosalam">
     <h1>Penilaian Santri</h1>
-    <p>Pondok Baitul Makmur Wonosalam</p>
+    <p>Pondok Pesantren Baitul Makmur Wonosalam</p>
     <input id="un" placeholder="Username / Nomor Induk" required autocomplete="username">
     <input id="pw" type="password" placeholder="Password" required autocomplete="current-password">
     <button>Masuk</button>
@@ -27,7 +28,7 @@
 
 <div id="app" hidden>
   <aside id="side">
-    <div class="brand"><span class="mark">PBM</span><div><b>Penilaian Santri</b><small>Baitul Makmur Wonosalam</small></div></div>
+    <div class="brand"><img class="mark" src="assets/icons/logo-128.png" alt=""><div><b>Penilaian Santri</b><small>Baitul Makmur Wonosalam</small></div></div>
     <nav id="nv"></nav>
     <div class="me">
       <b id="nm"></b><small id="rl"></small>
@@ -46,6 +47,6 @@
 </div>
 <div id="toast" role="status"></div>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-<script src="js/app.js?v=6"></script>
+<script src="js/app.js?v=7"></script>
 </body>
 </html>

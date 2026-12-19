@@ -25,13 +25,13 @@ input[type=checkbox]{width:auto;accent-color:var(--p)}
 #login{min-height:100vh;display:grid;place-items:center;padding:16px}
 #lf{background:var(--card);padding:32px;border-radius:28px;width:min(380px,100%);display:grid;gap:12px;text-align:center;box-shadow:var(--sh)}
 #lf h1{font-size:22px;margin:4px 0 0;font-weight:800}#lf p{margin:0 0 6px;color:var(--mu)}
-.logo{background:var(--p);color:#fff;font-weight:800;font-size:26px;border-radius:20px;padding:14px;width:96px;margin:0 auto 8px;letter-spacing:.02em}
+.logo{width:112px;height:112px;object-fit:contain;margin:0 auto 4px;display:block}
 
 /* layout */
 #app{display:flex;min-height:100vh}
 #side{position:sticky;top:16px;height:calc(100vh - 32px);margin:16px;width:264px;flex:none;background:var(--card);border-radius:28px;box-shadow:var(--sh);display:flex;flex-direction:column;padding:16px 12px;z-index:30}
 .brand{display:flex;gap:10px;align-items:center;padding:4px 10px 14px}
-.mark{background:var(--p);color:#fff;font-weight:800;border-radius:12px;padding:8px 9px;font-size:13px}
+.mark{width:42px;height:42px;object-fit:contain;flex:none}
 .brand b{display:block;font-size:14px}.brand small{color:var(--mu);font-size:12px}
 #nv{flex:1;overflow:auto;display:flex;flex-direction:column;gap:2px;padding-right:2px}
 .gl{font-size:12px;font-weight:700;color:var(--mu);padding:14px 14px 4px}
@@ -118,7 +118,7 @@ td.low{color:var(--no);font-weight:700}td.num{font-variant-numeric:tabular-nums}
 .bd2{background:var(--soft);color:var(--st);font-weight:700;font-size:13px;border-radius:999px;padding:4px 12px}
 .bd2.full{background:var(--okb);color:var(--ok)}
 .g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
-.in{display:grid;gap:5px}.in>span{font-size:13px;font-weight:600;color:var(--mu)}
+.in{display:grid;gap:5px}.in label{display:grid;gap:5px}.in label>span{font-size:13px;font-weight:600;color:var(--mu)}
 .in input{height:56px;text-align:center;font-size:20px;font-weight:800;border-radius:16px;letter-spacing:-.01em}
 .in input::placeholder{color:var(--mu);opacity:.6;font-weight:700}
 .in input.chg{border-color:var(--p);background:color-mix(in srgb,var(--soft) 55%,var(--card))}
@@ -166,3 +166,24 @@ td.low{color:var(--no);font-weight:700}td.num{font-variant-numeric:tabular-nums}
 @media print{#side,header,.noprint,.savebar,#toast,.more{display:none!important}body{background:#fff;color:#000}#view{padding:0;max-width:none}.box{box-shadow:none;padding:0}th{background:#eee}
  .rapor{box-shadow:none;border-radius:0;padding:0;margin:0;max-width:none;break-after:page;page-break-after:always}.rapor:last-child{break-after:auto;page-break-after:auto}
  th[data-sc]::after{content:""!important}}
+
+/* kategori penilaian */
+.kt{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:14px 2px 8px;font-weight:700;color:var(--st);font-size:14px}
+.kt:first-of-type{margin-top:0}.kt small{color:var(--mu);font-weight:600}
+.bg.q{background:#dcf5ea;color:#12805c}.bg.h{background:#fff1cf;color:#8a5a00}
+[data-theme=dark] .bg.q{background:#143a2e;color:#5fd3a1}[data-theme=dark] .bg.h{background:#3d2f0e;color:#f2c15b}
+.rapor .kh td{background:#e9eef9;font-weight:700;border:1px solid #333}
+.rapor .ks td{background:#f5f5f5;font-style:italic;border:1px solid #333}
+.fhint{font-size:13px;color:var(--mu);margin:0}
+@media print{.rapor .kh td,.rapor .ks td,.rapor .rn th,.rapor .tot td{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+/* catatan per tes, RFID, grafik */
+.nb{background:none;color:var(--p);padding:2px 6px;font-size:12px;font-weight:600;justify-self:start;border-radius:8px}
+.nb:hover{background:var(--soft)}.nb.has{color:var(--ok)}
+.in input.nt{height:auto;font-size:14px;font-weight:500;text-align:left;padding:8px 12px;letter-spacing:0;border-radius:12px}
+.sc.hit{outline:3px solid var(--p);outline-offset:2px}
+.filters .srch{margin:0}
+.chbox{position:relative;height:320px}
+.up{color:var(--ok);font-weight:700}.down{color:var(--no);font-weight:700}
+.rapor .rcw ul{margin:4px 0 0;padding-left:18px}
+@media print{.chbox{height:280px}}
